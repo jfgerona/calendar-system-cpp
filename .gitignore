@@ -1,0 +1,16 @@
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.log
+*.obj
+*.exe
+*.pdb
+*.ipch
+*.tlog
+*.lastbuildstate
